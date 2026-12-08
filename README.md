@@ -260,6 +260,7 @@ _This list is updated automatically by GitHub Actions._
 
 | Repository | Description | Language | Stars |
 |---|---|---|---:|
+| [watch-store](https://github.com/nitesh933438/watch-store) | nitesh watch store | TypeScript | 1 |
 | [WorkSphere-HRMS-Demo](https://github.com/nitesh933438/WorkSphere-HRMS-Demo) | 🚀 WorkSphere HRMS — A modern role-based HRMS for Admin, HR, Manager & Employee. Manage employees, attendance with GPS/geofence, leave, payroll, salary slips, documents, reports, requests, announcements & real-time notifications. 🔐 Firebase • ☁️ Cloudinary • ⚡ React/Vite • 📱 Responsive • 🚀 GitHub Pages. | JavaScript | 3 |
 | [My-Portfolio-2.0](https://github.com/nitesh933438/My-Portfolio-2.0) | Portfolio | TypeScript | 1 |
 | [nitesh933438](https://github.com/nitesh933438/nitesh933438) | 🚀 Aspiring Full Stack Developer \| MERN Stack \| Python \| DSA \| Building Real World Projects \| B.Tech CSE Student | — | 2 |
@@ -271,13 +272,9 @@ _This list is updated automatically by GitHub Actions._
 | [Digital-Vault](https://github.com/nitesh933438/Digital-Vault) | 🔐 Digital Vault — A modern, secure & responsive document management system for storing, organizing and managing files with ☁️ Firebase Cloud Storage, 🔑 Authentication & 📱 PWA support. | JavaScript | 1 |
 | [createproresume](https://github.com/nitesh933438/createproresume) | No description provided. | JavaScript | 1 |
 | [Doctor-Contact](https://github.com/nitesh933438/Doctor-Contact) | Doctor Contact | TypeScript | 1 |
-| [watch-store](https://github.com/nitesh933438/watch-store) | nitesh watch store | TypeScript | 1 |
 | [WhatsApp-Personal-AI-Bot-Demo](https://github.com/nitesh933438/WhatsApp-Personal-AI-Bot-Demo) | 🤖 AI-powered WhatsApp Personal Assistant with a modern web dashboard, chat management, real-time updates, Gemini AI, and responsive UI. | — | 0 |
 | [AttendX-AI](https://github.com/nitesh933438/AttendX-AI) | AttendX AI is a smart AI-powered camera attendance system that automatically detects faces, marks attendance in real time, and provides secure role-based access for Admin, Teachers, and Students. | TypeScript | 0 |
-| [Business](https://github.com/nitesh933438/Business) | Business | — | 0 |
-| [Doctor-Details](https://github.com/nitesh933438/Doctor-Details) | Doctor Details | — | 0 |
 | [StudyShare](https://github.com/nitesh933438/StudyShare) | StudyShare | TypeScript | 0 |
-| [Student-Portal](https://github.com/nitesh933438/Student-Portal) | Student Work | — | 0 |
 <!-- REPOSITORY-LIST:END -->
 
 ---
