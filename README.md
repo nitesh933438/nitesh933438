@@ -260,6 +260,10 @@ _This list is updated automatically by GitHub Actions._
 
 | Repository | Description | Language | Stars |
 |---|---|---|---:|
+| [NEXORA-BUSINESS-AI](https://github.com/nitesh933438/NEXORA-BUSINESS-AI) | AI-Powered Business Operating System | TypeScript | 0 |
+| [NEXORA-AI](https://github.com/nitesh933438/NEXORA-AI) | NEXORA AI - Personal Voice Assistant | Python | 0 |
+| [SmartCare-Clinic](https://github.com/nitesh933438/SmartCare-Clinic) | SmartCare Clinic Management System | TypeScript | 0 |
+| [Smart-Medical-Store](https://github.com/nitesh933438/Smart-Medical-Store) | No description provided. | TypeScript | 0 |
 | [watch-store](https://github.com/nitesh933438/watch-store) | nitesh watch store | TypeScript | 1 |
 | [WorkSphere-HRMS-Demo](https://github.com/nitesh933438/WorkSphere-HRMS-Demo) | 🚀 WorkSphere HRMS — A modern role-based HRMS for Admin, HR, Manager & Employee. Manage employees, attendance with GPS/geofence, leave, payroll, salary slips, documents, reports, requests, announcements & real-time notifications. 🔐 Firebase • ☁️ Cloudinary • ⚡ React/Vite • 📱 Responsive • 🚀 GitHub Pages. | JavaScript | 3 |
 | [My-Portfolio-2.0](https://github.com/nitesh933438/My-Portfolio-2.0) | Portfolio | TypeScript | 1 |
